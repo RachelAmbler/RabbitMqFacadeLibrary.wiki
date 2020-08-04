@@ -9,6 +9,17 @@ The facade has two factory methods, one to create a publisher, the other a consu
 ### Creating a publisher
 
 ```
+var mp = new MessageParameters()
+            {
+                    AutoAck = false,
+                    Durable = true,
+                    Mandatory = true,
+                    Persistent = true,
+                    Priority = 3,
+                    Resilient = true,
+                    TimeOut = 32000
+            };
+
 var ep = new PublisherParameters()
             {
                     AutoDelete = false,
